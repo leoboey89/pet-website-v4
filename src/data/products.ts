@@ -35,9 +35,9 @@ export const products: Product[] = [
     shortDescription:
       "Our signature recipe — ethically raised duck slow-baked at low temperatures to lock in nutrients and flavour.",
     story:
-      "Every batch of our Slow-Baked Duck begins with free-range ducks raised on open farms in New Zealand. We slow-bake each piece at just 90°C for 18 hours — a process that preserves the natural enzymes and amino acids that conventional high-heat kibble destroys. The result is a deeply nutritious, incredibly aromatic food that even the fussiest dogs can't resist.",
+      "Every batch of our Slow-Baked Duck begins with free-range ducks raised on open farms in New Zealand. We slow-bake each piece at just 90\u00B0C for 18 hours \u2014 a process that preserves the natural enzymes and amino acids that conventional high-heat kibble destroys. The result is a deeply nutritious, incredibly aromatic food that even the fussiest dogs can\u2019t resist.",
     ingredients:
-      "Fresh duck (35%), dehydrated duck (20%), sweet potato, peas, duck fat, flaxseed, dried beet pulp, brewer's yeast, minerals, vitamins, rosemary extract",
+      "Fresh duck (35%), dehydrated duck (20%), sweet potato, peas, duck fat, flaxseed, dried beet pulp, brewer\u2019s yeast, minerals, vitamins, rosemary extract",
     guaranteedAnalysis:
       "Crude Protein: min 28% | Crude Fat: min 16% | Crude Fibre: max 4% | Moisture: max 10%",
     feedingGuide: [
@@ -47,26 +47,10 @@ export const products: Product[] = [
       { weight: "25-40 kg", dailyGrams: "280-400g" },
     ],
     benefits: [
-      {
-        icon: "heart",
-        label: "Heart Health",
-        description: "Rich in taurine for cardiovascular function",
-      },
-      {
-        icon: "sparkles",
-        label: "Skin & Coat",
-        description: "Omega-3 & 6 for a glossy, healthy coat",
-      },
-      {
-        icon: "shield",
-        label: "Immune Support",
-        description: "Antioxidant-rich ingredients for strong immunity",
-      },
-      {
-        icon: "zap",
-        label: "Sustained Energy",
-        description: "Complex carbs for all-day vitality",
-      },
+      { icon: "heart", label: "Heart Health", description: "Rich in taurine for cardiovascular function" },
+      { icon: "sparkles", label: "Skin & Coat", description: "Omega-3 & 6 for a glossy, healthy coat" },
+      { icon: "shield", label: "Immune Support", description: "Antioxidant-rich ingredients for strong immunity" },
+      { icon: "zap", label: "Sustained Energy", description: "Complex carbs for all-day vitality" },
     ],
     packSizes: ["1.5kg", "4.8kg", "14.4kg"],
     keyFacts: [
@@ -86,13 +70,13 @@ export const products: Product[] = [
     texture: "Air-Dried",
     badges: ["New"],
     images: [
-      "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&q=80",
-      "https://images.unsplash.com/photo-1560807707-8cc77767d783?w=800&q=80",
+      "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=800&q=80",
+      "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=800&q=80",
     ],
     shortDescription:
       "100% grass-fed New Zealand lamb, air-dried to preserve raw nutrition in a convenient format.",
     story:
-      "Our Grass-Fed Lamb is sourced from pasture-raised sheep in the rolling hills of Canterbury, New Zealand. Using a gentle air-drying process that takes 24 hours, we remove moisture while preserving the raw nutritional profile that dogs thrive on. No artificial preservatives needed — the process itself is the preservation.",
+      "Our Grass-Fed Lamb is sourced from pasture-raised sheep in the rolling hills of Canterbury, New Zealand. Using a gentle air-drying process that takes 24 hours, we remove moisture while preserving the raw nutritional profile that dogs thrive on. No artificial preservatives needed \u2014 the process itself is the preservation.",
     ingredients:
       "Lamb (96%), New Zealand green-lipped mussel, kelp, parsley, rosemary extract",
     guaranteedAnalysis:
@@ -104,26 +88,10 @@ export const products: Product[] = [
       { weight: "25-40 kg", dailyGrams: "180-260g" },
     ],
     benefits: [
-      {
-        icon: "beef",
-        label: "High Protein",
-        description: "96% lamb content for muscle maintenance",
-      },
-      {
-        icon: "bone",
-        label: "Joint Health",
-        description: "Green-lipped mussel for mobility",
-      },
-      {
-        icon: "leaf",
-        label: "Natural",
-        description: "No artificial preservatives or colours",
-      },
-      {
-        icon: "flame",
-        label: "Raw Nutrition",
-        description: "Air-dried to preserve raw benefits",
-      },
+      { icon: "beef", label: "High Protein", description: "96% lamb content for muscle maintenance" },
+      { icon: "bone", label: "Joint Health", description: "Green-lipped mussel for mobility" },
+      { icon: "leaf", label: "Natural", description: "No artificial preservatives or colours" },
+      { icon: "flame", label: "Raw Nutrition", description: "Air-dried to preserve raw benefits" },
     ],
     packSizes: ["400g", "1kg", "4kg"],
     keyFacts: [
@@ -147,9 +115,9 @@ export const products: Product[] = [
       "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80",
     ],
     shortDescription:
-      "Wild-caught Pacific salmon — ideal for dogs with sensitivities, packed with omega-3 for radiant skin and coat.",
+      "Wild-caught Pacific salmon \u2014 ideal for dogs with sensitivities, packed with omega-3 for radiant skin and coat.",
     story:
-      "Some dogs need a gentler protein source, and wild Pacific salmon is one of nature's best. Our Salmon recipe is designed for dogs with food sensitivities — a single animal protein combined with easily digestible sweet potato and pumpkin. Rich in EPA and DHA omega-3 fatty acids, this recipe supports healthy skin, a lustrous coat, and cognitive function.",
+      "Some dogs need a gentler protein source, and wild Pacific salmon is one of nature\u2019s best. Our Salmon recipe is designed for dogs with food sensitivities \u2014 a single animal protein combined with easily digestible sweet potato and pumpkin. Rich in EPA and DHA omega-3 fatty acids, this recipe supports healthy skin, a lustrous coat, and cognitive function.",
     ingredients:
       "Fresh salmon (30%), dehydrated salmon (18%), sweet potato, pumpkin, peas, salmon oil, coconut oil, turmeric, ginger, rosemary extract",
     guaranteedAnalysis:
@@ -161,26 +129,10 @@ export const products: Product[] = [
       { weight: "25-40 kg", dailyGrams: "290-420g" },
     ],
     benefits: [
-      {
-        icon: "sparkles",
-        label: "Skin & Coat",
-        description: "Omega-3 rich for a glossy, itch-free coat",
-      },
-      {
-        icon: "brain",
-        label: "Brain Health",
-        description: "DHA supports cognitive function",
-      },
-      {
-        icon: "shield",
-        label: "Hypoallergenic",
-        description: "Single protein for sensitive dogs",
-      },
-      {
-        icon: "heart",
-        label: "Anti-Inflammatory",
-        description: "Turmeric and ginger reduce inflammation",
-      },
+      { icon: "sparkles", label: "Skin & Coat", description: "Omega-3 rich for a glossy, itch-free coat" },
+      { icon: "brain", label: "Brain Health", description: "DHA supports cognitive function" },
+      { icon: "shield", label: "Hypoallergenic", description: "Single protein for sensitive dogs" },
+      { icon: "heart", label: "Anti-Inflammatory", description: "Turmeric and ginger reduce inflammation" },
     ],
     packSizes: ["1.5kg", "4.8kg", "14.4kg"],
     keyFacts: [
@@ -198,15 +150,15 @@ export const products: Product[] = [
     protein: "Venison",
     lifeStage: "All Life Stages",
     texture: "Freeze-Dried",
-    badges: ["Editor's Pick"],
+    badges: ["Editor\u2019s Pick"],
     images: [
       "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=800&q=80",
       "https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=800&q=80",
     ],
     shortDescription:
-      "100% wild venison — freeze-dried into bite-sized training treats. Nothing added, nothing removed.",
+      "100% wild venison \u2014 freeze-dried into bite-sized training treats. Nothing added, nothing removed.",
     story:
-      "Our Wild Venison Bites are as pure as it gets: one ingredient, one purpose. Wild New Zealand venison is freeze-dried at -40°C, locking in raw nutrients and that irresistible game flavour dogs love. Perfect as training rewards, meal toppers, or just because they deserve something special.",
+      "Our Wild Venison Bites are as pure as it gets: one ingredient, one purpose. Wild New Zealand venison is freeze-dried at -40\u00B0C, locking in raw nutrients and that irresistible game flavour dogs love. Perfect as training rewards, meal toppers, or just because they deserve something special.",
     ingredients: "Wild venison (100%)",
     guaranteedAnalysis:
       "Crude Protein: min 55% | Crude Fat: min 20% | Crude Fibre: max 1% | Moisture: max 5%",
@@ -217,26 +169,10 @@ export const products: Product[] = [
       { weight: "25-40 kg", dailyGrams: "40-60g" },
     ],
     benefits: [
-      {
-        icon: "award",
-        label: "Training Reward",
-        description: "Perfectly sized for positive reinforcement",
-      },
-      {
-        icon: "leaf",
-        label: "Single Ingredient",
-        description: "100% venison, nothing else",
-      },
-      {
-        icon: "flame",
-        label: "Raw Nutrition",
-        description: "Freeze-dried to preserve all nutrients",
-      },
-      {
-        icon: "sparkles",
-        label: "Novel Protein",
-        description: "Great for dogs with common protein allergies",
-      },
+      { icon: "award", label: "Training Reward", description: "Perfectly sized for positive reinforcement" },
+      { icon: "leaf", label: "Single Ingredient", description: "100% venison, nothing else" },
+      { icon: "flame", label: "Raw Nutrition", description: "Freeze-dried to preserve all nutrients" },
+      { icon: "sparkles", label: "Novel Protein", description: "Great for dogs with common protein allergies" },
     ],
     packSizes: ["50g", "120g"],
     keyFacts: [
@@ -256,7 +192,7 @@ export const products: Product[] = [
     texture: "Slow-Baked Kibble",
     badges: ["Best Seller"],
     images: [
-      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80",
+      "https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?w=800&q=80",
       "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80",
     ],
     shortDescription:
@@ -274,26 +210,10 @@ export const products: Product[] = [
       { weight: "10-20 kg", dailyGrams: "200-340g" },
     ],
     benefits: [
-      {
-        icon: "brain",
-        label: "Brain Development",
-        description: "DHA from fish oil for cognitive growth",
-      },
-      {
-        icon: "bone",
-        label: "Strong Bones",
-        description: "Optimal calcium-phosphorus ratio",
-      },
-      {
-        icon: "heart",
-        label: "Digestive Health",
-        description: "Live probiotics for a healthy gut",
-      },
-      {
-        icon: "zap",
-        label: "Growth Support",
-        description: "Nutrient-dense for rapid development",
-      },
+      { icon: "brain", label: "Brain Development", description: "DHA from fish oil for cognitive growth" },
+      { icon: "bone", label: "Strong Bones", description: "Optimal calcium-phosphorus ratio" },
+      { icon: "heart", label: "Digestive Health", description: "Live probiotics for a healthy gut" },
+      { icon: "zap", label: "Growth Support", description: "Nutrient-dense for rapid development" },
     ],
     packSizes: ["1.5kg", "4.8kg"],
     keyFacts: [
@@ -314,43 +234,27 @@ export const products: Product[] = [
     badges: ["New"],
     images: [
       "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80",
-      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80",
+      "https://images.unsplash.com/photo-1534361960057-19889db9621e?w=800&q=80",
     ],
     shortDescription:
       "A daily scoop of scientifically formulated probiotics and prebiotics for optimal digestive health.",
     story:
-      "80% of your dog's immune system lives in their gut. Our Daily Gut Health supplement combines 10 billion CFU of multi-strain probiotics with prebiotic fibre from chicory root, creating the ideal environment for beneficial gut bacteria to thrive. Just one scoop daily — sprinkled on any food — supports digestion, nutrient absorption, and immune function.",
+      "80% of your dog\u2019s immune system lives in their gut. Our Daily Gut Health supplement combines 10 billion CFU of multi-strain probiotics with prebiotic fibre from chicory root, creating the ideal environment for beneficial gut bacteria to thrive. Just one scoop daily \u2014 sprinkled on any food \u2014 supports digestion, nutrient absorption, and immune function.",
     ingredients:
       "Chicory root (prebiotic fibre), multi-strain probiotic blend (L. acidophilus, B. animalis, L. rhamnosus), pumpkin powder, ginger root, slippery elm bark",
     guaranteedAnalysis:
       "Probiotics: min 10 billion CFU/g | Crude Fibre: min 12% | Moisture: max 8%",
     feedingGuide: [
-      { weight: "1-10 kg", dailyGrams: "½ scoop" },
+      { weight: "1-10 kg", dailyGrams: "\u00BD scoop" },
       { weight: "10-25 kg", dailyGrams: "1 scoop" },
-      { weight: "25-40 kg", dailyGrams: "1½ scoops" },
+      { weight: "25-40 kg", dailyGrams: "1\u00BD scoops" },
       { weight: "40+ kg", dailyGrams: "2 scoops" },
     ],
     benefits: [
-      {
-        icon: "heart",
-        label: "Gut Health",
-        description: "10 billion CFU probiotics per serving",
-      },
-      {
-        icon: "shield",
-        label: "Immune Support",
-        description: "Strengthens the gut-immune connection",
-      },
-      {
-        icon: "leaf",
-        label: "Natural",
-        description: "Plant-based prebiotics, no fillers",
-      },
-      {
-        icon: "sparkles",
-        label: "Easy to Use",
-        description: "Just sprinkle on any food",
-      },
+      { icon: "heart", label: "Gut Health", description: "10 billion CFU probiotics per serving" },
+      { icon: "shield", label: "Immune Support", description: "Strengthens the gut-immune connection" },
+      { icon: "leaf", label: "Natural", description: "Plant-based prebiotics, no fillers" },
+      { icon: "sparkles", label: "Easy to Use", description: "Just sprinkle on any food" },
     ],
     packSizes: ["90g (30-day)", "180g (60-day)"],
     keyFacts: [
