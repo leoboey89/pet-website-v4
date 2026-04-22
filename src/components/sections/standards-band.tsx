@@ -1,30 +1,25 @@
 import { AnimatedSection } from "@/components/ui/animated-section";
-import { Timer, Leaf, ShieldCheck, Heart } from "lucide-react";
 
 const standards = [
   {
-    icon: Timer,
     number: "18",
     unit: "hrs",
     title: "Slow-Baked",
     description: "Low & slow at 90\u00B0C to preserve every nutrient",
   },
   {
-    icon: Leaf,
     number: "100",
     unit: "%",
     title: "Ethically Sourced",
     description: "Free-range, grass-fed, wild-caught \u2014 always",
   },
   {
-    icon: ShieldCheck,
     number: "0",
     unit: "",
     title: "Artificial Nasties",
     description: "No preservatives, no fillers, no compromises",
   },
   {
-    icon: Heart,
     number: "1",
     unit: "",
     title: "Shared Mission",
@@ -34,9 +29,9 @@ const standards = [
 
 export function StandardsBand() {
   return (
-    <section className="section-dark section-spacing relative overflow-hidden">
-      {/* Background texture */}
-      <div className="absolute inset-0 opacity-[0.04]">
+    <section className="section-dark relative overflow-hidden">
+      {/* Subtle background texture */}
+      <div className="absolute inset-0 opacity-[0.03]">
         <div
           className="w-full h-full"
           style={{
@@ -47,48 +42,59 @@ export function StandardsBand() {
         />
       </div>
 
-      <div className="container-wide relative z-10">
-        <AnimatedSection className="text-center mb-16 lg:mb-24">
+      {/* Top gradient edge */}
+      <div className="h-px bg-gradient-to-r from-transparent via-[var(--color-bark)] to-transparent" />
+
+      <div className="container-wide relative z-10 py-24 lg:py-36">
+        <AnimatedSection className="text-center mb-20 lg:mb-28">
           <p className="text-label mb-5">Our standards</p>
-          <h2 className="text-h2 max-w-3xl mx-auto leading-tight">
+          <h2 className="text-h1 max-w-3xl mx-auto leading-[1.1]">
             We believe dogs deserve food made with{" "}
-            <span className="italic text-[var(--color-terracotta-light)]">
+            <em className="not-italic text-[var(--color-terracotta-light)]">
               the same care
-            </span>{" "}
+            </em>{" "}
             we&rsquo;d want for ourselves.
           </h2>
         </AnimatedSection>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10 max-w-5xl mx-auto">
-          {standards.map((item, i) => (
-            <AnimatedSection
-              key={item.title}
-              delay={i * 120}
-              className="text-center"
-            >
-              <div className="w-12 h-12 rounded-full bg-[var(--color-charcoal)] border border-[var(--color-bark)] flex items-center justify-center mx-auto mb-6">
-                <item.icon className="w-5 h-5 text-[var(--color-terracotta-light)]" strokeWidth={1.5} />
-              </div>
-              <div className="mb-3 flex items-baseline justify-center gap-0.5">
-                <span className="font-[family-name:var(--font-display)] text-[clamp(2.75rem,5vw,4rem)] font-normal leading-none tracking-tight">
-                  {item.number}
-                </span>
-                {item.unit && (
-                  <span className="text-[var(--color-terracotta-light)] text-sm font-medium">
-                    {item.unit}
-                  </span>
+        {/* Stats Grid */}
+        <div className="max-w-4xl mx-auto">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-0">
+            {standards.map((item, i) => (
+              <AnimatedSection
+                key={item.title}
+                delay={i * 150}
+                className="text-center px-4 py-8 lg:py-0 relative"
+              >
+                {/* Vertical divider */}
+                {i > 0 && (
+                  <div className="hidden lg:block absolute left-0 top-1/2 -translate-y-1/2 w-px h-20 bg-gradient-to-b from-transparent via-[var(--color-bark)] to-transparent" />
                 )}
-              </div>
-              <h3 className="font-[family-name:var(--font-display)] text-base lg:text-lg font-medium text-[var(--color-cream)] mb-2">
-                {item.title}
-              </h3>
-              <p className="text-[13px] text-[var(--color-stone)] leading-relaxed max-w-[200px] mx-auto">
-                {item.description}
-              </p>
-            </AnimatedSection>
-          ))}
+
+                <div className="mb-4 flex items-baseline justify-center gap-0">
+                  <span className="font-[family-name:var(--font-display)] text-[clamp(3rem,6vw,4.5rem)] font-normal leading-none tracking-tight">
+                    {item.number}
+                  </span>
+                  {item.unit && (
+                    <span className="text-[var(--color-terracotta-light)] text-lg font-medium ml-0.5">
+                      {item.unit}
+                    </span>
+                  )}
+                </div>
+                <h3 className="font-[family-name:var(--font-display)] text-sm lg:text-base font-medium text-[var(--color-cream)] mb-2 tracking-wide">
+                  {item.title}
+                </h3>
+                <p className="text-[12px] text-[var(--color-stone)] leading-relaxed max-w-[180px] mx-auto">
+                  {item.description}
+                </p>
+              </AnimatedSection>
+            ))}
+          </div>
         </div>
       </div>
+
+      {/* Bottom gradient edge */}
+      <div className="h-px bg-gradient-to-r from-transparent via-[var(--color-bark)] to-transparent" />
     </section>
   );
 }

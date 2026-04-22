@@ -22,7 +22,7 @@ export const journalPosts: JournalPost[] = [
     readingTime: "6 min read",
     date: "2026-04-10",
     image:
-      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?w=800&q=80",
     featured: true,
     content:
       "The pet food industry has a temperature problem. Most commercial kibble is produced through extrusion — a process that pushes ingredients through a machine at temperatures exceeding 150°C for mere seconds. It's fast, it's efficient, and it destroys a significant portion of the nutritional value that was in those ingredients to begin with...",
